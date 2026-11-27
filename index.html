@@ -6,48 +6,58 @@
 <title>Simonpietro Guido – Data Analyst</title>
 <meta name="description" content="Simonpietro Guido, Data Analyst in Lisbon: SQL, Python, Power BI and Tableau. Projects, experience and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="home">
 <header id="top"></header>
 
 <main>
-<section class="band"><div class="wrap">
-  <h1>Data Analyst in Lisbon, turning operations know-how into clear numbers</h1>
-  <p class="soft" style="font-size:clamp(18px,2vw,20px);margin-top:16px">15 years running restaurant floors, 5 years in quality operations, now SQL, Python, Power BI and Tableau. This page is my career as a dashboard.</p>
-  <div class="ctas"><a class="btn solid" href="projects.html">See my projects</a><a class="btn" href="contact.html">Get in touch</a></div>
-  <span class="open">Open to Data Analyst and BI Analyst roles in Lisbon or remote in Portugal</span>
+<section class="band hero" aria-label="Introduction">
+  <canvas class="datafield" id="field" aria-hidden="true"></canvas>
+  <div class="wrap grid">
+    <div class="intro">
+      <p class="role">Data Analyst in Lisbon</p>
+      <p class="query" aria-label="SELECT next_role FROM opportunities WHERE city = Lisbon; result: Data Analyst"><span id="q" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span><span class="res" id="qres" aria-hidden="true">→ Data Analyst</span></p>
+      <h1>Simonpietro Guido</h1>
+      <p class="lead">I spent 15 years running restaurant floors and 5 years auditing quality before making data my job. Today I work with SQL, Python, Power BI and Tableau, and I still think like the person who has to act on the result.</p>
+      <div class="ctas"><a class="btn solid" href="projects.html">See my projects</a><a class="btn" href="contact.html">Get in touch</a></div>
+      <span class="open">Open to Data Analyst and BI Analyst roles in Lisbon or remote in Portugal</span>
+    </div>
+    <figure class="portrait"><img src="assets/img/portrait.webp" alt="Portrait of Simonpietro Guido" width="640" height="789"></figure>
+  </div>
+</section>
 
-  <div class="kpis" style="margin-top:32px" aria-label="Key figures">
-    <div class="kpi pk"><b>2nd</b><span>place for my solo final project at Ironhack</span></div>
-    <div class="kpi"><b>9,371</b><span>job postings collected from 5 APIs</span></div>
-    <div class="kpi"><b>50,488</b><span>clients analysed in an A/B test</span></div>
-    <div class="kpi"><b>26</b><span>content moderators audited as Quality Analyst</span></div>
-    <div class="kpi"><b>7 yrs</b><span>leading restaurant teams of 15–20 people</span></div>
-    <div class="kpi"><b>4</b><span>working languages: IT, FR, EN, PT</span></div>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="kpis lift" aria-label="Key figures">
+    <div class="kpi pk"><b data-to="15">15</b><span>countries covered by my job-market analysis</span></div>
+    <div class="kpi"><b data-to="9371">9,371</b><span>job postings collected from 5 APIs</span></div>
+    <div class="kpi"><b data-to="50488">50,488</b><span>clients analysed in an A/B test</span></div>
+    <div class="kpi"><b data-to="26">26</b><span>content moderators audited as Quality Analyst</span></div>
+    <div class="kpi"><b data-to="7" data-suffix=" yrs">7 yrs</b><span>leading restaurant teams of 15–20 people</span></div>
+    <div class="kpi"><b data-to="4">4</b><span>working languages: IT, FR, EN, PT</span></div>
   </div>
 
   <div class="dash">
-    <section class="panel s12" aria-labelledby="g-title">
-      <h2 id="g-title">Career timeline, 2005–2026</h2>
-      <p class="small">Each bar is a stretch of work; darker bars are the roles I held longest or most recently.</p>
-      <div class="gantt" id="gantt"></div>
-      <div class="gaxis"><span></span><div><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2026</span></div></div>
+    <section class="panel s12" aria-labelledby="mo-title">
+      <h2 id="mo-title">My career in tiles, 2005–2026</h2>
+      <p class="small">One azulejo for each year. Hover or tap a tile to see what I was doing.</p>
+      <div class="mosaic" id="mosaic"></div>
+      <div class="yrs" id="yrs" aria-hidden="true"></div>
+      <ul class="legend" id="legend"></ul>
+      <div class="yearcard" id="yearcard" aria-live="polite"></div>
     </section>
 
-    <section class="azul s5" aria-labelledby="f-title"><div class="in">
-      <h2 id="f-title" style="font-size:clamp(22px,2.4vw,30px)">Two tools take a bootcamp graduate from 6% to 30% of Data Analyst jobs</h2>
-      <p class="small">Share of 3,371 postings in 15 countries that a graduate's skills fully cover. Source: my project JobFitCheck, Oct–Nov 2026.</p>
-      <div class="bars">
-        <div class="bar big"><div class="lab"><span>Skills taught in the bootcamp</span><b>6%</b></div><div class="track"><div class="fill" data-w="6"></div></div></div>
-        <div class="bar big pk"><div class="lab"><span>Plus Power BI and Excel</span><b>30%</b></div><div class="track"><div class="fill" data-w="30"></div></div></div>
-      </div>
-      <p style="margin:18px 0 0"><a href="jobfitcheck.html">How I measured it</a></p>
+    <section class="azul s6" aria-labelledby="pt-title"><div class="in match">
+      <h2 id="pt-title" style="font-size:clamp(22px,2.4vw,30px)">What Portuguese Data Analyst jobs ask for, and what I bring</h2>
+      <p class="small">Share of 92 Portuguese postings with a full description that ask for each skill. Source: my project JobFitCheck, Oct–Nov 2026.</p>
+      <div class="bars" id="match"></div>
+      <p style="margin:18px 0 0"><a href="jobfitcheck.html">How I collected the data</a></p>
     </div></section>
 
-    <section class="panel s7" aria-labelledby="m-title">
+    <section class="panel s6" aria-labelledby="m-title">
       <h2 id="m-title">Tools used in each project</h2>
+      <p class="small">Hover a project to find its card below.</p>
       <div class="scroll"><table class="mx" id="mx"></table></div>
     </section>
   </div>
@@ -65,18 +75,111 @@
 <script>
 {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const Y0 = 2005, Y1 = 2027, pos = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2);
-const lanes = [
-  ["Hospitality", "Staff, then manager in Rome and Paris", [[2005, 2012, "Restaurant staff", "lt"], [2012, 2019.6, "Manager, teams of 15–20", ""], [2019.8, 2020, "", "lt"]]],
-  ["Customer support", "Sitel (Airbnb), Sunrise", [[2020.05, 2021.8, "", "lt"]]],
-  ["Quality", "Moderator, then Quality Analyst", [[2021.7, 2023.35, "", "lt"], [2023.35, 2025.5, "", ""]]],
-  ["Data analytics", "Ironhack bootcamp, 2026", [[2026.67, 2027, "", "pk"]]]
-];
-document.getElementById('gantt').innerHTML = lanes.map(([name, sub, segs]) =>
-  '<div class="grow"><div><b>' + esc(name) + '</b><span class="small" style="display:block;line-height:1.3">' + esc(sub) + '</span></div><div class="lane">' +
-  segs.map(([a, b, l, c]) => '<span class="seg ' + c + '" style="left:' + pos(a) + '%;width:' + (pos(b) - pos(a)).toFixed(2) + '%">' + esc(l) + '</span>').join('') +
-  '</div></div>').join('');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/* hero: a live field of data series, sweeping like a chart cursor */
+const cv = document.getElementById('field'), cx = cv.getContext('2d');
+let W = 0, H = 0, dpr = 1, t0 = performance.now(), running = true;
+const seeds = [[.9, .0017, .55, 1.3], [1.6, .0026, .38, .7], [2.3, .0013, .7, 1.9]];
+const series = (x, k, t) => { const [a, f, base, ph] = seeds[k]; return H * (base + .09 * Math.sin(x * f + ph + t * .00025 * a) + .05 * Math.sin(x * f * 2.7 + ph * 2 - t * .0004)); };
+const size = () => { dpr = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+const draw = t => {
+  cx.clearRect(0, 0, W, H);
+  cx.fillStyle = 'rgba(255,255,255,.18)';
+  for (let x = 14; x < W; x += 28) for (let y = 14; y < H; y += 28) cx.fillRect(x, y, 1.4, 1.4);
+  cx.strokeStyle = 'rgba(255,255,255,.14)'; cx.lineWidth = 1;
+  for (let y = H * .2; y < H; y += H * .2) { cx.beginPath(); cx.moveTo(0, y); cx.lineTo(W, y); cx.stroke(); }
+  const sweep = ((t - t0) * .06) % (W + 200) - 100;
+  seeds.forEach((_, k) => {
+    cx.beginPath();
+    for (let x = 0; x <= W; x += 6) { const y = series(x, k, t); x ? cx.lineTo(x, y) : cx.moveTo(x, y); }
+    cx.strokeStyle = k === 1 ? 'rgba(255,170,200,.55)' : 'rgba(255,255,255,' + (k ? .32 : .45) + ')';
+    cx.lineWidth = k === 0 ? 2 : 1.4; cx.stroke();
+    for (let x = 30; x < W; x += 120) { cx.beginPath(); cx.arc(x, series(x, k, t), 2, 0, 7); cx.fillStyle = 'rgba(255,255,255,.5)'; cx.fill(); }
+  });
+  if (sweep > 0 && sweep < W) {
+    cx.strokeStyle = 'rgba(255,255,255,.35)'; cx.setLineDash([4, 5]); cx.beginPath(); cx.moveTo(sweep, 0); cx.lineTo(sweep, H); cx.stroke(); cx.setLineDash([]);
+    seeds.forEach((_, k) => { cx.beginPath(); cx.arc(sweep, series(sweep, k, t), 4.5, 0, 7); cx.fillStyle = k === 1 ? '#ffaac8' : '#fff'; cx.fill(); });
+  }
+};
+const loop = t => { if (running) { draw(t); requestAnimationFrame(loop); } };
+size(); new ResizeObserver(() => { size(); if (reduce) draw(t0 + 4000); }).observe(cv);
+if (reduce) draw(t0 + 4000);
+else {
+  requestAnimationFrame(loop);
+  const hio = new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !running) { running = true; requestAnimationFrame(loop); } else if (!v) running = false; });
+  hio.observe(cv);
+}
+
+/* typed SQL query */
+const qParts = [['kw','SELECT'],['',' next_role '],['kw','FROM'],['',' opportunities '],['kw','WHERE'],['',' city = \'Lisbon\';']];
+const qEl = document.getElementById('q'), qRes = document.getElementById('qres');
+const qText = qParts.map(p => p[1]).join('');
+const render = n => { let left = n, out = ''; for (const [cl, tx] of qParts) { if (left <= 0) break; const piece = tx.slice(0, left); left -= tx.length; out += cl ? '<span class="kw">' + esc(piece) + '</span>' : esc(piece); } qEl.innerHTML = out; };
+if (reduce) { render(qText.length); qRes.classList.add('on'); }
+else { let n = 0; setTimeout(function type() { render(++n); if (n < qText.length) setTimeout(type, 38 + Math.random() * 40); else setTimeout(() => qRes.classList.add('on'), 350); }, 700); }
+
+/* KPI count-up */
+const fmt = n => n.toLocaleString('en-US');
+const count = el => {
+  const to = +el.dataset.to, suf = el.dataset.suffix || '', t0 = performance.now(), dur = 1400;
+  const step = t => { const p = Math.min((t - t0) / dur, 1), e = 1 - (1 - p) ** 3; el.textContent = fmt(Math.round(to * e)) + suf; if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+};
+const nums = document.querySelectorAll('[data-to]');
+if (!reduce && 'IntersectionObserver' in window) {
+  const kio = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { nums.forEach(count); kio.disconnect(); } }, {threshold: .4});
+  kio.observe(document.querySelector('.kpis'));
+}
+
+/* career mosaic */
+const sectors = {
+  hs: ["Restaurants", "light-dark(#a9c0ea,#3d5a94)"],
+  hm: ["Restaurant management", "light-dark(#1d4fa3,#5e8be0)"],
+  cq: ["Customer support and quality", "light-dark(#0f2f6b,#9fbcf2)"],
+  da: ["Data analytics", "light-dark(#c93d6e,#f08bb0)"]
+};
+const years = [];
+for (let y = 2005; y <= 2011; y++) years.push([y, 'hs', 'Working in restaurants in Italy, learning the trade from the floor up.']);
+const mgmt = {
+  2012: 'First role as a manager, at 21: running a restaurant floor.',
+  2013: 'Managing restaurant teams: shifts, stock and the cash at the end of every service.',
+  2014: 'Moved to Paris as maître d\'hôtel assistant: staff, inventory and hiring.',
+  2015: 'Paris: managing the room, the inventory and the cash system.',
+  2016: 'Managing restaurant teams of 15–20 people.',
+  2017: 'Room manager in Rome: staff, orders and daily cash reconciliation.',
+  2018: 'Room manager in Rome, also running the cash register system.',
+  2019: 'Last year as a restaurant manager in Rome.'
+};
+for (let y = 2012; y <= 2019; y++) years.push([y, 'hm', mgmt[y]]);
+years.push([2020, 'cq', 'Moved to Lisbon: Customer Support Specialist for Airbnb at Sitel, deciding refunds and rebookings.']);
+years.push([2021, 'cq', 'Technical support for Sunrise, then Content Moderator at Arcowave.']);
+years.push([2022, 'cq', 'Content Moderator, training new moderators through shadowing.']);
+years.push([2023, 'cq', 'Promoted to Quality Analyst at Conectys (formerly Arcowave).']);
+years.push([2024, 'cq', 'Quality Analyst: auditing 26 moderators and reporting to management.']);
+years.push([2025, 'cq', 'Quality Analyst until June 2025.']);
+years.push([2026, 'da', 'Ironhack Data Analytics Bootcamp, with JobFitCheck as my final project.']);
+const mo = document.getElementById('mosaic'), card = document.getElementById('yearcard');
+mo.innerHTML = years.map(([y, s], i) => '<button type="button" style="--c:' + sectors[s][1] + ';--d:' + (i * 45) + '" data-i="' + i + '" aria-pressed="false" aria-label="' + y + ': ' + esc(sectors[s][0]) + '"></button>').join('');
+document.getElementById('yrs').innerHTML = years.map(([y], i) => '<span>' + (i % 3 === 0 || y === 2026 ? "'" + String(y).slice(2) : '') + '</span>').join('');
+document.getElementById('legend').innerHTML = Object.values(sectors).map(([n, c]) => '<li><i style="--c:' + c + '"></i>' + esc(n) + '</li>').join('');
+const show = i => {
+  const [y, s, t] = years[i];
+  card.innerHTML = '<b>' + y + '</b><span>' + esc(sectors[s][0]) + '</span><p style="margin:6px 0 0">' + esc(t) + '</p>';
+  mo.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.i == i)));
+};
+['mouseover', 'focusin', 'click'].forEach(ev => mo.addEventListener(ev, e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); }));
+show(years.length - 1);
+if (reduce || !('IntersectionObserver' in window)) mo.classList.add('on', 'ready');
+else { const mio = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { mo.classList.add('on'); setTimeout(() => mo.classList.add('ready'), 1600); mio.disconnect(); } }, {threshold: .3}); mio.observe(mo); }
+
+/* Portuguese market match */
+const skills = [["Power BI",79,1],["SQL",78,1],["Python",47,1],["Excel",30,1],["Azure",27,0],["Tableau",25,1],["Snowflake",18,0]];
+document.getElementById('match').innerHTML = skills.map(([n, v, h]) =>
+  '<div class="bar' + (h ? '' : ' lt') + '"><div class="lab"><span>' + esc(n) + (h ? '<em class="have">I use it</em>' : '<em class="have no">Not yet</em>') + '</span><b>' + v + '%</b></div><div class="track"><div class="fill" data-w="' + v + '"></div></div></div>').join('');
+document.querySelectorAll('#match .fill').forEach(f => window.__observeFill(f));
+
+/* tools matrix */
 const tools = ["SQL","Python","ML","Stats","Power BI","Tableau","Streamlit","APIs"];
 const use = [
   ["JobFitCheck","jobfitcheck.html",[1,1,1,0,1,0,1,1]],
@@ -86,8 +189,12 @@ const use = [
   ["Shark Safety","shark.html",[0,1,0,0,0,0,0,0]]
 ];
 document.getElementById('mx').innerHTML = '<thead><tr><th>Project</th>' + tools.map(t => '<th>' + esc(t) + '</th>').join('') + '</tr></thead><tbody>' +
-  use.map(([p, h, r]) => '<tr><td><a href="' + h + '">' + esc(p) + '</a></td>' + r.map((v, i) => '<td' + (v ? ' class="on" aria-label="' + esc(tools[i]) + '"' : '') + '></td>').join('') + '</tr>').join('') + '</tbody>';
+  use.map(([p, h, r]) => '<tr data-p="' + h + '"><td><a href="' + h + '">' + esc(p) + '</a></td>' + r.map((v, i) => '<td' + (v ? ' class="on" aria-label="' + esc(tools[i]) + '"' : '') + '></td>').join('') + '</tr>').join('') + '</tbody>';
 
+/* hover sync: matrix row and project card light up together */
+const sync = (p, on) => document.querySelectorAll('tr[data-p="' + p + '"], .card[href="' + p + '"]').forEach(el => el.classList.toggle('hl', on));
+document.addEventListener('mouseover', e => { const t = e.target.closest('tr[data-p], .card'); if (t) sync(t.dataset.p || t.getAttribute('href'), true); });
+document.addEventListener('mouseout', e => { const t = e.target.closest('tr[data-p], .card'); if (t) sync(t.dataset.p || t.getAttribute('href'), false); });
 }
 </script>
 </body>
