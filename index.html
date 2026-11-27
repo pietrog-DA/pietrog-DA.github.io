@@ -4,240 +4,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simonpietro Guido – Data Analyst</title>
-<meta name="description" content="Simonpietro Guido, Data Analyst in Lisbon. SQL, Python, Power BI and Tableau. Projects, experience and contact.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="description" content="Simonpietro Guido, Data Analyst in Lisbon: SQL, Python, Power BI and Tableau. Projects, experience and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: a confident career-changer's portfolio, warm but precise.
-   IDEA: an azulejo tile panel from Lisbon, the city he works in; each section is a panel of tiles.
-   PICTURE: a framed azulejo panel holding his own finding from JobFitCheck as a bar chart.
-   COLOUR and TYPE: cobalt tile blue on white, Lisbon pink as the one accent; Fraunces titles, Hanken Grotesk text.
-   LAYOUT: title full width, the tile panel as a wide band below; projects with one featured panel, then a timeline. */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0c1a33);--ink:light-dark(#14213d,#e8eefb);--soft:light-dark(#4a5876,#a9b7d4);
---cobalt:light-dark(#1d4fa3,#7fa6ee);--tile:light-dark(#e9f0fc,#13254a);--line:light-dark(#c9d6ee,#2a3f69);
---pink:light-dark(#d9487a,#f08bb0);--onc:light-dark(#ffffff,#0c1a33)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-a{color:var(--cobalt)}a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.01em}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:.4em}
-h3{font-size:22px;font-weight:500}
-p{margin:0 0 1em;max-width:66ch}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
-.tinted{background:var(--tile)}
-
-/* nav */
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
-nav .me{font-family:Fraunces,serif;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none;margin-right:auto}
-nav a{text-decoration:none;font-weight:500;padding:8px 0}
-
-/* hero */
-.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--soft);margin-top:18px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--cobalt)}
-.btn.solid{background:var(--cobalt);color:var(--onc)}
-.btn.ghost{color:var(--cobalt)}
-.open{display:inline-block;margin-top:22px;color:var(--pink);font-weight:700}
-
-/* azulejo panel */
-.panel{margin-top:clamp(32px,5vw,56px);border-radius:6px;padding:clamp(14px,2.4vw,26px);
-background-color:var(--cobalt);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='2'%3E%3Cpath d='M28 4l24 24-24 24L4 28z'/%3E%3Ccircle cx='28' cy='28' r='8'/%3E%3Cpath d='M0 0h56v56H0z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='3' fill='%23ffffff' fill-opacity='.7'/%3E%3C/svg%3E");background-size:56px 56px}
-.panel .inner{background:var(--bg);border-radius:4px;padding:clamp(20px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px);align-items:center}
-.panel h2{font-size:clamp(26px,3vw,36px)}
-.panel .src{font-size:14px;color:var(--soft);margin:0}
-.bars{display:grid;gap:22px}
-.bar .lab{display:flex;justify-content:space-between;gap:12px;font-weight:500;margin-bottom:8px}
-.bar .lab b{font-family:Fraunces,serif;font-size:clamp(28px,4vw,40px);line-height:1;color:var(--cobalt);white-space:nowrap}
-.bar.up .lab b{color:var(--pink)}
-.track{height:28px;background:var(--tile);border-radius:3px;overflow:hidden}
-.fill{height:100%;width:0;background:var(--cobalt);border-radius:3px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
-.bar.up .fill{background:var(--pink)}
-.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:-12px}
-
-/* path */
-.path{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);counter-reset:step}
-.path li{border-top:4px solid var(--cobalt);padding-top:16px}
-.path li:last-child{border-color:var(--pink)}
-.path .yrs{font-weight:700;color:var(--soft);font-size:15px}
-.path h3{margin:4px 0 8px}
-
-/* projects */
-.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin-top:28px}
-.proj{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column}
-.proj.feat{grid-column:1/-1;border:0;background:var(--cobalt);color:var(--onc)}
-.proj.feat a{color:var(--onc)}
-.proj.feat .tags span{border-color:color-mix(in srgb,var(--onc) 55%,transparent)}
-.proj.feat .who{color:var(--onc);opacity:.85}
-.proj h3{font-family:Fraunces,serif;font-weight:700;font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
-.proj.feat h3{font-size:clamp(26px,3.4vw,38px)}
-.who{font-size:15px;color:var(--soft);font-weight:500;margin-bottom:12px}
-.proj ul{margin:0 0 16px;padding-left:20px}.proj li{margin-bottom:6px}
-.feat .cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:auto 0 16px}
-.tags span{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
-.links{display:flex;flex-wrap:wrap;gap:8px 20px}
-.links a{font-weight:700;text-underline-offset:4px;padding:6px 0}
-.award{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:15px;border-radius:999px;padding:4px 14px;margin-bottom:14px}
-
-/* experience */
-.xp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:28px}
-.time{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
-.time li{position:relative;padding:0 0 26px 26px}
-.time li::before{content:"";position:absolute;left:-9px;top:7px;width:15px;height:15px;background:var(--cobalt);transform:rotate(45deg)}
-.time .when{font-size:15px;font-weight:700;color:var(--soft)}
-.time h3{font-size:21px;margin:2px 0 6px}
-.time p{margin:0;color:var(--soft)}
-.side h3{font-family:Fraunces,serif;font-weight:700;font-size:22px;margin:0 0 10px}
-.side section{margin-bottom:30px}
-.skills{display:grid;gap:14px}
-.skills div b{display:block}
-.skills div span{color:var(--soft)}
-.langs{display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
-.langs dt{font-weight:700}.langs dd{margin:0;color:var(--soft)}
-
-/* contact */
-.contact{background:var(--cobalt);color:var(--onc)}
-.contact a{color:var(--onc)}
-.contact .rows{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:20px;font-size:19px}
-.contact .rows a{font-weight:700;text-underline-offset:5px}
-footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
-
-@media (max-width:860px){.panel .inner,.xp,.feat .cols{grid-template-columns:minmax(0,1fr)}.projects{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.path{grid-template-columns:minmax(0,1fr)}nav .links-nav{width:100%}body{font-size:16px}}
-</style>
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<nav><div class="wrap">
-  <a class="me" href="#top">Simonpietro Guido</a>
-  <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
-</div></nav>
+<body data-page="home">
+<header id="top"></header>
 
-<header class="band hero" id="top"><div class="wrap">
+<main>
+<section class="band"><div class="wrap">
   <h1>Data Analyst in Lisbon, turning operations know-how into clear numbers</h1>
-  <p class="lead">I spent 15 years running restaurant floors and 5 years auditing quality before I made data my job. Today I work with SQL, Python, Power BI and Tableau, and I still think like the person who has to act on the result.</p>
-  <div class="ctas">
-    <a class="btn solid" href="#projects">See my projects</a>
-    <a class="btn ghost" href="#contact">Get in touch</a>
-  </div>
+  <p class="soft" style="font-size:clamp(18px,2vw,20px);margin-top:16px">15 years running restaurant floors, 5 years in quality operations, now SQL, Python, Power BI and Tableau. This page is my career as a dashboard.</p>
+  <div class="ctas"><a class="btn solid" href="projects.html">See my projects</a><a class="btn" href="contact.html">Get in touch</a></div>
   <span class="open">Open to Data Analyst and BI Analyst roles in Lisbon or remote in Portugal</span>
 
-  <figure class="panel" aria-labelledby="chart-title">
-    <div class="inner">
-      <div>
-        <h2 id="chart-title">Two tools take a bootcamp graduate from 6% to 30% of Data Analyst jobs</h2>
-        <p>From my final project, JobFitCheck: 3,371 Data Analyst and BI postings in 15 countries, read skill by skill.</p>
-        <p class="src">Share of postings a graduate's skills fully cover. Source: JobFitCheck, Oct–Nov 2026.</p>
-      </div>
+  <div class="kpis" style="margin-top:32px" aria-label="Key figures">
+    <div class="kpi pk"><b>2nd</b><span>place for my solo final project at Ironhack</span></div>
+    <div class="kpi"><b>9,371</b><span>job postings collected from 5 APIs</span></div>
+    <div class="kpi"><b>50,488</b><span>clients analysed in an A/B test</span></div>
+    <div class="kpi"><b>26</b><span>content moderators audited as Quality Analyst</span></div>
+    <div class="kpi"><b>7 yrs</b><span>leading restaurant teams of 15–20 people</span></div>
+    <div class="kpi"><b>4</b><span>working languages: IT, FR, EN, PT</span></div>
+  </div>
+
+  <div class="dash">
+    <section class="panel s12" aria-labelledby="g-title">
+      <h2 id="g-title">Career timeline, 2005–2026</h2>
+      <p class="small">Each bar is a stretch of work; darker bars are the roles I held longest or most recently.</p>
+      <div class="gantt" id="gantt"></div>
+      <div class="gaxis"><span></span><div><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2026</span></div></div>
+    </section>
+
+    <section class="azul s5" aria-labelledby="f-title"><div class="in">
+      <h2 id="f-title" style="font-size:clamp(22px,2.4vw,30px)">Two tools take a bootcamp graduate from 6% to 30% of Data Analyst jobs</h2>
+      <p class="small">Share of 3,371 postings in 15 countries that a graduate's skills fully cover. Source: my project JobFitCheck, Oct–Nov 2026.</p>
       <div class="bars">
-        <div class="bar"><div class="lab"><span>Skills taught in the bootcamp</span><b>6%</b></div><div class="track"><div class="fill" data-w="6"></div></div></div>
-        <div class="bar up"><div class="lab"><span>Plus Power BI and Excel</span><b>30%</b></div><div class="track"><div class="fill" data-w="30"></div></div></div>
-        <div class="scale"><span>0%</span><span>of postings</span><span>100%</span></div>
+        <div class="bar big"><div class="lab"><span>Skills taught in the bootcamp</span><b>6%</b></div><div class="track"><div class="fill" data-w="6"></div></div></div>
+        <div class="bar big pk"><div class="lab"><span>Plus Power BI and Excel</span><b>30%</b></div><div class="track"><div class="fill" data-w="30"></div></div></div>
       </div>
-    </div>
-  </figure>
-</div></header>
+      <p style="margin:18px 0 0"><a href="jobfitcheck.html">How I measured it</a></p>
+    </div></section>
 
-<section class="band tinted" id="about"><div class="wrap">
-  <h2>How I got to data</h2>
-  <p>Every job I have had ran on numbers someone had to trust: covers and cash at the end of a service, accuracy scores for a moderation team, completion rates in a funnel. The tools changed; the question stayed the same.</p>
-  <ol class="path">
-    <li><span class="yrs">2005 – 2020</span><h3>Hospitality</h3><p>15 years in restaurants in Italy and France, 7 as a manager of teams of 15–20 people: hiring, shifts, inventory, supplier orders and daily cash reconciliation.</p></li>
-    <li><span class="yrs">2020 – 2025</span><h3>Customer and quality operations</h3><p>Support for Airbnb and Sunrise, then Quality Analyst at Conectys, auditing 26 content moderators and reporting findings to management.</p></li>
-    <li><span class="yrs">2026</span><h3>Data analytics</h3><p>Ironhack Data Analytics Bootcamp. My solo final project, JobFitCheck, took 2nd place in the class.</p></li>
-  </ol>
+    <section class="panel s7" aria-labelledby="m-title">
+      <h2 id="m-title">Tools used in each project</h2>
+      <div class="scroll"><table class="mx" id="mx"></table></div>
+    </section>
+  </div>
 </div></section>
 
-<section class="band" id="projects"><div class="wrap">
+<section class="band tinted"><div class="wrap">
   <h2>Projects</h2>
-  <p>Each project starts from a business question and ends with a recommendation. Code and data are on GitHub.</p>
-  <div class="projects" id="plist"></div>
+  <p>Each project starts from a question and ends with a recommendation. Open one to see the data, the method and the results.</p>
+  <div class="cards" id="cards"></div>
 </div></section>
+</main>
 
-<section class="band tinted" id="experience"><div class="wrap">
-  <h2>Experience and skills</h2>
-  <div class="xp">
-    <ul class="time" id="tlist"></ul>
-    <div class="side">
-      <section><h3>Toolbox</h3><div class="skills" id="slist"></div></section>
-      <section><h3>How I work</h3><div class="skills" id="wlist"></div></section>
-      <section><h3>Education</h3><p><b>Data Analytics Bootcamp</b>, Ironhack (online), Sep – Nov 2026</p><p><b>Technical diploma in Quantity Surveying</b>, I.S.I.S.S. M. Buonarroti, Caserta, 2010</p></section>
-      <section><h3>Languages</h3><dl class="langs"><dt>Italian</dt><dd>Native</dd><dt>French</dt><dd>Professional</dd><dt>English</dt><dd>Professional (B2)</dd><dt>Portuguese</dt><dd>Intermediate (B1)</dd></dl></section>
-    </div>
-  </div>
-</div></section>
-
-<section class="band contact" id="contact"><div class="wrap">
-  <h2>Let's talk</h2>
-  <p>I'm looking for a Data Analyst or BI Analyst role in Lisbon or remote in Portugal. The quickest way to reach me is LinkedIn or email.</p>
-  <div class="rows">
-    <a href="https://www.linkedin.com/in/simonpietro-guido-ab1b76207">LinkedIn</a>
-    <a href="https://github.com/pietrog-DA">GitHub</a>
-    <a href="mailto:pietroguido90@gmail.com">pietroguido90@gmail.com</a>
-  </div>
-</div></section>
-
-<footer><div class="wrap">© 2026 Simonpietro Guido · Lisbon, Portugal</div></footer>
-
+<footer id="foot"></footer>
+<script src="assets/site.js"></script>
 <script>
 {
-const gh = r => "https://github.com/pietrog-DA/" + r;
-const projects = [
-  {feat:true, title:"JobFitCheck", award:"2nd place, Ironhack final project", who:"Solo project · Nov 2026",
-   text:"A job-fit coach for junior Data Analysts: paste a job ad, get a 0–100 match score and a plan for the gaps.",
-   points:["Collected 9,371 postings from 5 job APIs; 3,371 unique Data Analyst and BI roles in 15 countries after cleaning","Python pipeline into a PostgreSQL star schema, with quality checks after every load and skill rules validated at 96%+ precision","Two scikit-learn models: NMF job archetypes and a skill recommender","13-page Power BI report and a live Streamlit app"],
-   tags:["Python","PostgreSQL","scikit-learn","Power BI","Streamlit"],
-   links:[["Open the live app","https://jobfitcheck.streamlit.app/"],["GitHub",gh("jobfitcheck")]]},
-  {title:"Vanguard A/B test", who:"Team of 3 with Pariya Lakani and Yurii Slobodchukov · Oct 2026",
-   text:"Did a redesigned online process help clients finish? Completion rose from 65.6% to 69.3% across 50,488 clients (p < 0.001), but missed the 5-point business target. I built the team's interactive dashboard.",
-   tags:["Python","SciPy","A/B testing","Streamlit","Tableau"],
-   links:[["Analysis",gh("vanguard-ab-test")],["My dashboard",gh("Streamlit_project_final")],["Tableau","https://public.tableau.com/app/profile/pariya.lakani/viz/vanguard_dashboard_final/vanguard_executive_dashboard"]]},
-  {title:"Wine Quality Predictor", who:"Machine learning · Oct 2026",
-   text:"Predicting premium wines from 12 lab measurements on 6,497 wines. Two separate Random Forests for red and white wines reached 90% accuracy and 0.936 ROC-AUC; SMOTE was rejected because it raised false positives.",
-   tags:["scikit-learn","XGBoost","Feature engineering"], links:[["GitHub",gh("ML_project")]]},
-  {title:"The Mancini Effect", who:"Sports analytics · Oct 2026",
-   text:"Does a top manager make players better? A custom 5–10 rating built on minutes, goals, assists, xG and xA, and a projection of Italy's 2030 starting XI.",
-   tags:["pandas","Seaborn","Data modelling"], links:[["GitHub",gh("ProjectWeek3NA")]]},
-  {title:"Shark Safety Checker", who:"Team project · Sep 2026",
-   text:"An interactive beach-safety tool built on the Global Shark Attack File: search a location, get a danger score, a safety grade and the seasonal pattern.",
-   tags:["pandas","ipywidgets","Data cleaning"], links:[["GitHub",gh("TeamSharpShark")]]}
-];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const tags = t => '<div class="tags">' + t.map(x => '<span>' + esc(x) + '</span>').join('') + '</div>';
-const links = l => '<div class="links">' + l.map(([t,u]) => '<a href="' + esc(u) + '">' + esc(t) + '</a>').join('') + '</div>';
-document.getElementById('plist').innerHTML = projects.map(p => p.feat
-  ? '<article class="proj feat"><span class="award">' + esc(p.award) + '</span><h3>' + esc(p.title) + '</h3><div class="who">' + esc(p.who) + '</div><div class="cols"><div><p>' + esc(p.text) + '</p>' + tags(p.tags) + links(p.links) + '</div><ul>' + p.points.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></article>'
-  : '<article class="proj"><h3>' + esc(p.title) + '</h3><div class="who">' + esc(p.who) + '</div><p>' + esc(p.text) + '</p>' + tags(p.tags) + links(p.links) + '</article>'
-).join('');
-
-const time = [
-  ["May 2023 – Jun 2025","Quality Analyst, Conectys","Audited the work of 26 content moderators, built quality reports in Excel and Google Sheets and ran coaching sessions."],
-  ["Sep 2021 – May 2023","Content Moderator, Conectys","Reviewed content for a major social network and onboarded new moderators."],
-  ["Apr – Oct 2021","Technical Support, Sunrise","Phone support in Italian and French for internet, TV and fixed lines."],
-  ["Jan 2020 – Feb 2021","Customer Support Specialist, Sitel (Airbnb)","Calls and tickets in Italian and English; refunds and rebookings within policy."],
-  ["2005 – 2020","Restaurant Manager and Maître d'hôtel Assistant, Italy and France","7 years managing teams of 15–20 people: hiring, shifts, inventory and cash reconciliation."]
+const Y0 = 2005, Y1 = 2027, pos = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2);
+const lanes = [
+  ["Hospitality", "Staff, then manager in Rome and Paris", [[2005, 2012, "Restaurant staff", "lt"], [2012, 2019.6, "Manager, teams of 15–20", ""], [2019.8, 2020, "", "lt"]]],
+  ["Customer support", "Sitel (Airbnb), Sunrise", [[2020.05, 2021.8, "", "lt"]]],
+  ["Quality", "Moderator, then Quality Analyst", [[2021.7, 2023.35, "", "lt"], [2023.35, 2025.5, "", ""]]],
+  ["Data analytics", "Ironhack bootcamp, 2026", [[2026.67, 2027, "", "pk"]]]
 ];
-document.getElementById('tlist').innerHTML = time.map(([w,t,d]) => '<li><div class="when">' + esc(w) + '</div><h3>' + esc(t) + '</h3><p>' + esc(d) + '</p></li>').join('');
+document.getElementById('gantt').innerHTML = lanes.map(([name, sub, segs]) =>
+  '<div class="grow"><div><b>' + esc(name) + '</b><span class="small" style="display:block;line-height:1.3">' + esc(sub) + '</span></div><div class="lane">' +
+  segs.map(([a, b, l, c]) => '<span class="seg ' + c + '" style="left:' + pos(a) + '%;width:' + (pos(b) - pos(a)).toFixed(2) + '%">' + esc(l) + '</span>').join('') +
+  '</div></div>').join('');
 
-const skills = [["SQL","MySQL, PostgreSQL, CTEs, views, star schema"],["Python","pandas, NumPy, SciPy, scikit-learn, Plotly"],["BI and reporting","Power BI, Tableau, Streamlit, Excel, Google Sheets"],["Analysis","A/B testing, hypothesis testing, EDA, KPI reporting"],["Other","REST APIs, web scraping, Git"]];
-const row = ([k,v]) => '<div><b>' + esc(k) + '</b><span>' + esc(v) + '</span></div>';
-document.getElementById('slist').innerHTML = skills.map(row).join('');
-const work = [["Stakeholder communication","Reported quality findings to management and turned analyses into business recommendations"],["Team leadership","7 years leading restaurant teams of 15–20 people: hiring, shifts and training"],["Coaching and feedback","Ran feedback sessions and training material for 26 content moderators"],["Attention to detail","Quality audits, daily cash reconciliation and data quality checks on every load"],["Working under pressure","Full restaurant services and real-time refund decisions for Airbnb customers"],["Adaptability","Worked in Italy, France and Portugal and moved from hospitality to data"]];
-document.getElementById('wlist').innerHTML = work.map(row).join('');
+const tools = ["SQL","Python","ML","Stats","Power BI","Tableau","Streamlit","APIs"];
+const use = [
+  ["JobFitCheck","jobfitcheck.html",[1,1,1,0,1,0,1,1]],
+  ["Vanguard A/B test","vanguard.html",[0,1,0,1,0,1,1,0]],
+  ["Wine Quality","wine.html",[0,1,1,0,0,0,0,0]],
+  ["Mancini Effect","mancini.html",[0,1,0,0,0,0,0,0]],
+  ["Shark Safety","shark.html",[0,1,0,0,0,0,0,0]]
+];
+document.getElementById('mx').innerHTML = '<thead><tr><th>Project</th>' + tools.map(t => '<th>' + esc(t) + '</th>').join('') + '</tr></thead><tbody>' +
+  use.map(([p, h, r]) => '<tr><td><a href="' + h + '">' + esc(p) + '</a></td>' + r.map((v, i) => '<td' + (v ? ' class="on" aria-label="' + esc(tools[i]) + '"' : '') + '></td>').join('') + '</tr>').join('') + '</tbody>';
 
-const fills = document.querySelectorAll('.fill');
-const grow = () => fills.forEach(f => f.style.width = f.dataset.w + '%');
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { grow(); io.disconnect(); } }, {threshold:.3});
-  io.observe(document.querySelector('.panel'));
-} else grow();
 }
 </script>
 </body>

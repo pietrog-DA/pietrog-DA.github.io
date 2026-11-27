@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobFitCheck – Simonpietro Guido</title>
+<meta name="description" content="JobFitCheck: a job-fit coach for junior Data Analysts built on 9,371 job postings.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="jobfitcheck">
+<header id="top"></header>
+<main>
+<section class="band phead"><div class="wrap">
+<p class="small"><a href="projects.html">Projects</a></p>
+<h1>JobFitCheck: where does a junior Data Analyst fit?</h1>
+<p class="soft" style="font-size:clamp(18px,2vw,20px);margin-top:14px">My solo final project at Ironhack, ranked 2nd in the class. Paste any job ad and get a 0–100 match score, the requirements highlighted and a plan for the gaps.</p>
+<div class="meta"><div><b>Role</b>Solo project, end to end</div><div><b>When</b>Oct – Nov 2026</div><div><b>Data</b>9,371 postings, 5 job APIs</div><div><b>Stack</b>Python, PostgreSQL, scikit-learn, Power BI, Streamlit</div></div>
+<div class="ctas"><a class="btn solid" href="https://jobfitcheck.streamlit.app/">Open the live app</a><a class="btn" href="https://github.com/pietrog-DA/jobfitcheck">See it on GitHub</a></div>
+</div></section>
+<section class="band tinted"><div class="wrap story">
+<div>
+<h2>The question</h2>
+<p>All 13 people in my bootcamp class asked the same thing: where do I fit? Job ads are wish lists, and nobody can read 3,000 of them to find what really matters. So I read them with code.</p>
+<h2>What I built</h2>
+<ul class="clean">
+<li>Collected 9,371 postings in one month from Adzuna, JSearch, the German Jobsuche, ITJobs and Arbeitnow, then removed reposts: 3,371 unique Data Analyst and BI roles in 15 countries.</li>
+<li>Read each ad with multilingual rules in 8 languages for 32 skills, seniority, work mode, language and degree. Skill rules match LLM-extracted tags with 96%+ precision.</li>
+<li>Loaded everything into a PostgreSQL star schema, with data quality checks after every load.</li>
+<li>Trained two scikit-learn models: NMF to find four types of Data Analyst job, and a skill recommender that picks what to learn next.</li>
+<li>Delivered a 13-page Power BI report and a Streamlit app.</li>
+</ul>
+</div>
+<div>
+<h2>The pipeline</h2>
+<ol class="flow"><li>5 job APIs</li><li>Python cleaning</li><li>PostgreSQL</li><li>2 ML models</li><li>Power BI + Streamlit</li></ol>
+<h2 style="margin-top:32px">What Portugal asks for</h2>
+<p class="small">Share of 92 Portuguese postings with a full description that ask for each skill.</p>
+<div class="bars"><div class="bar pk"><div class="lab"><span>Power BI</span><b>79%</b></div><div class="track"><div class="fill" data-w="79"></div></div></div><div class="bar "><div class="lab"><span>SQL</span><b>78%</b></div><div class="track"><div class="fill" data-w="78"></div></div></div><div class="bar "><div class="lab"><span>Python</span><b>47%</b></div><div class="track"><div class="fill" data-w="47"></div></div></div><div class="bar "><div class="lab"><span>Excel</span><b>30%</b></div><div class="track"><div class="fill" data-w="30"></div></div></div><div class="bar "><div class="lab"><span>Tableau</span><b>25%</b></div><div class="track"><div class="fill" data-w="25"></div></div></div></div>
+<p class="small" style="margin-top:16px">Also in Portugal: 70% of postings are written in English, and 34% of those that state a work mode are remote.</p>
+</div>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Key findings</h2>
+<ul class="clean">
+<li><b>SQL is the constant:</b> asked in 7–8 postings out of 10, in every market and every year since 2020.</li>
+<li><b>Power BI grew 4x since 2020</b> and leads Tableau outside the USA (60% vs 32%).</li>
+<li><b>Language is the hidden barrier:</b> about 9 in 10 postings in France and Germany need the local language; Portugal, Spain and Poland are the most English-friendly.</li>
+<li><b>What to learn next:</b> Power BI and Excel take a bootcamp graduate from 6% to 30% of postings.</li>
+</ul>
+<div class="shots" style="margin-top:28px">
+<figure><img src="assets/img/jfc-analyzer.jpg" alt="Job Ad Analyzer page: a job ad with a match score and highlighted requirements" loading="lazy" width="1400" height="912"><figcaption>Job Ad Analyzer: paste an ad, get a score and the gaps.</figcaption></figure>
+<figure><img src="assets/img/jfc-market.jpg" alt="Market dashboard with skill trends 2020 to 2026 and the most requested skills in Europe" loading="lazy" width="1400" height="912"><figcaption>Market dashboard: demand, skills and work mode by market.</figcaption></figure>
+<figure><img src="assets/img/jfc-learning.jpg" alt="Learning path page recommending the next skills to learn" loading="lazy" width="1400" height="817"><figcaption>My learning path: the skills that open the most postings.</figcaption></figure>
+<figure><img src="assets/img/jfc-map.jpg" alt="Map of Data Analyst postings across Europe and North America" loading="lazy" width="1400" height="630"><figcaption>Where the jobs are: London, Lisbon and Paris lead.</figcaption></figure>
+</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><nav class="next" id="next" aria-label="More projects"></nav></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

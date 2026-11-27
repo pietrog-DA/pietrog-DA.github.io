@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shark Safety Checker – Simonpietro Guido</title>
+<meta name="description" content="Interactive beach-safety tool built on the Global Shark Attack File.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="shark">
+<header id="top"></header>
+<main>
+<section class="band phead"><div class="wrap">
+<p class="small"><a href="projects.html">Projects</a></p>
+<h1>Shark Safety Checker: how safe is this beach?</h1>
+<p class="soft" style="font-size:clamp(18px,2vw,20px);margin-top:14px">A team project that turns the Global Shark Attack File into a simple check: pick a place, a month and a time of day, and see the risk.</p>
+<div class="meta"><div><b>Role</b>Team project; data cleaning and the interactive tool</div><div><b>When</b>Sep 2026</div><div><b>Data</b>Global Shark Attack File</div><div><b>Stack</b>Python, pandas, regex, ipywidgets</div></div>
+<div class="ctas"><a class="btn solid" href="https://github.com/pietrog-DA/TeamSharpShark">See it on GitHub</a></div>
+</div></section>
+<section class="band tinted"><div class="wrap story">
+<div>
+<h2>What it does</h2>
+<ul class="clean">
+<li><b>Location search</b> by beach, city, state or country, with text cleaning and case-insensitive matching.</li>
+<li><b>Danger score</b> weighted by severity: 3 points for a non-fatal incident, 12 for a fatal one.</li>
+<li><b>Seasonal chart</b> of incidents by month, with the chosen month highlighted.</li>
+<li><b>Report an incident</b> form that adds a new record to the dataset.</li>
+</ul>
+<p>Two versions: an interactive one with dropdowns and buttons, and a text-only one for the terminal.</p>
+</div>
+<div>
+<h2>Safety grades</h2>
+<table class="data"><thead><tr><th>Grade</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>S</td><td>Safe, minimal risk</td></tr><tr><td>A</td><td>Very low risk</td></tr><tr><td>B</td><td>Low to moderate risk</td></tr><tr><td>C</td><td>Elevated risk</td></tr><tr><td>F</td><td>High risk</td></tr>
+</tbody></table>
+<h2 style="margin-top:28px">Data work</h2>
+<p>The raw file mixes formats in nearly every column. We cleaned dates, countries, locations, time of day and fatality with pandas and regular expressions, then saved a clean dataset for the tool.</p>
+</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><nav class="next" id="next" aria-label="More projects"></nav></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

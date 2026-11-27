@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wine Quality Predictor – Simonpietro Guido</title>
+<meta name="description" content="Machine learning model that predicts premium wines from lab measurements.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="wine">
+<header id="top"></header>
+<main>
+<section class="band phead"><div class="wrap">
+<p class="small"><a href="projects.html">Projects</a></p>
+<h1>Wine Quality Predictor: fewer false premium labels</h1>
+<p class="soft" style="font-size:clamp(18px,2vw,20px);margin-top:14px">Tasting panels are slow and subjective. I built a model that pre-screens wines from 12 lab measurements, tuned to avoid labelling ordinary wine as premium.</p>
+<div class="meta"><div><b>Role</b>Machine learning project</div><div><b>When</b>Oct 2026</div><div><b>Data</b>6,497 Vinho Verde wines, UCI</div><div><b>Stack</b>scikit-learn, XGBoost, pandas, Seaborn</div></div>
+<div class="ctas"><a class="btn solid" href="https://github.com/pietrog-DA/ML_project">See it on GitHub</a></div>
+</div></section>
+<section class="band tinted"><div class="wrap">
+<h2>Six models compared on the same test set</h2>
+<p>Stratified 20% holdout: 1,300 wines. "Premium" means a quality score of 7 or more, only 19.6% of the data.</p>
+<div class="scroll panel" style="padding:8px 14px"><table class="data"><thead><tr><th>Model</th><th>Precision</th><th>Recall</th><th>F1</th><th>Accuracy</th><th>ROC-AUC</th><th>False positives</th></tr></thead><tbody><tr><td>Logistic Regression</td><td>38.2%</td><td>75.0%</td><td>0.51</td><td>74.5%</td><td>80.2%</td><td>310</td></tr><tr><td>Decision Tree</td><td>41.2%</td><td>80.1%</td><td>0.54</td><td>76.2%</td><td>81.2%</td><td>293</td></tr><tr><td>XGBoost (one model)</td><td>64.3%</td><td>68.4%</td><td>0.66</td><td>86.5%</td><td>90.2%</td><td>97</td></tr><tr><td>Random Forest (one model)</td><td>70.6%</td><td>67.6%</td><td>0.69</td><td>88.2%</td><td>91.0%</td><td>72</td></tr><tr><td>Random Forest + SMOTE</td><td>66.0%</td><td>70.7%</td><td>0.68</td><td>87.0%</td><td>91.4%</td><td>95</td></tr><tr class=win><td>Two Random Forests + features (final)</td><td>74.0%</td><td>77.0%</td><td>0.75</td><td>90.0%</td><td>93.6%</td><td>70</td></tr></tbody></table></div>
+</div></section>
+<section class="band"><div class="wrap story">
+<div>
+<h2>False premium labels by model</h2>
+<p class="small">Ordinary wines wrongly labelled premium, out of 1,300 test wines.</p>
+<div class="bars"><div class="bar lt"><div class="lab"><span>Logistic Regression</span><b>310</b></div><div class="track"><div class="fill" data-w="100.0"></div></div></div><div class="bar lt"><div class="lab"><span>Decision Tree</span><b>293</b></div><div class="track"><div class="fill" data-w="94.5"></div></div></div><div class="bar lt"><div class="lab"><span>XGBoost (one model)</span><b>97</b></div><div class="track"><div class="fill" data-w="31.3"></div></div></div><div class="bar lt"><div class="lab"><span>Random Forest (one model)</span><b>72</b></div><div class="track"><div class="fill" data-w="23.2"></div></div></div><div class="bar lt"><div class="lab"><span>Random Forest + SMOTE</span><b>95</b></div><div class="track"><div class="fill" data-w="30.6"></div></div></div><div class="bar pk"><div class="lab"><span>Two Random Forests + features (final)</span><b>70</b></div><div class="track"><div class="fill" data-w="22.6"></div></div></div></div>
+</div>
+<div>
+<h2>What made the difference</h2>
+<ul class="clean">
+<li><b>Two models instead of one.</b> Red and white wines differ chemically, and a single model leaned towards the 3x more common white wines. Separate Random Forests fixed that.</li>
+<li><b>Five features from wine-making:</b> total acidity, bound sulfur dioxide, the free-to-total SO2 ratio, sugar-to-alcohol and acid-to-sugar.</li>
+<li><b>Saying no to SMOTE.</b> Oversampling raised recall a little but pushed false positives from 72 to 95, so I used class weights instead.</li>
+</ul>
+<p>Result: 90% accuracy, 0.936 ROC-AUC and the fewest false premium labels of all models.</p>
+</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><nav class="next" id="next" aria-label="More projects"></nav></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
